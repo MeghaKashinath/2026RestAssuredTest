@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-22T18:24:09 IST" name="Default suite" finished-at="2026-07-22T18:24:10 IST" duration-ms="914">
+    <groups>
+    </groups>
+    <test started-at="2026-07-22T18:24:09 IST" name="Default test" finished-at="2026-07-22T18:24:10 IST" duration-ms="914">
+      <class name="DAY1.Httprequres">
+        <test-method signature="deleteuser()[pri:4, instance:DAY1.Httprequres@3270d194]" started-at="2026-07-22T18:24:09 IST" name="deleteuser" finished-at="2026-07-22T18:24:10 IST" duration-ms="690" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteuser -->
+        <test-method signature="pathqueryparam()[pri:5, instance:DAY1.Httprequres@3270d194]" started-at="2026-07-22T18:24:10 IST" name="pathqueryparam" finished-at="2026-07-22T18:24:10 IST" duration-ms="104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pathqueryparam -->
+        <test-method signature="cookiesTest()[pri:6, instance:DAY1.Httprequres@3270d194]" started-at="2026-07-22T18:24:10 IST" name="cookiesTest" finished-at="2026-07-22T18:24:10 IST" duration-ms="106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cookiesTest -->
+      </class> <!-- DAY1.Httprequres -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
