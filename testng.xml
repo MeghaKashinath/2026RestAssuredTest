@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="RestAssuredAutomationFramework Suite">
+    <test name="Httprequres Test">
+        <classes>
+            <class name="DAY1.Httprequres"/>
+        </classes>
+    </test>
+</suite>
